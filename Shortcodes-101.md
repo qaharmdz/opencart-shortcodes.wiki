@@ -1,4 +1,8 @@
-# Shortcodes 101 #
 
 ### Shortcodes as on WordPress ###
 
+### Why We Need It ###
+
+### Usage Possibility ###
+
+### Limitation ###

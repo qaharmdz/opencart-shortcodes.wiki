@@ -1,6 +1,5 @@
-# Installation #
 
 ### Requirements ###
 
 
-### Install ###
+### Installation ###

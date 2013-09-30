@@ -1,4 +1,3 @@
-# Changelog #
 
 \* Fixed
 ^ Improvements

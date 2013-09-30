@@ -1,5 +1,3 @@
-#Available Shortcodes#
-
 http://codex.wordpress.org/Shortcode_API
 
 ###product_link###
