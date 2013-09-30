@@ -2,9 +2,13 @@ Welcome to the opencart-shortcodes wiki!
 
 Term of Content:
 
-1. [Install](https://github.com/qahar/opencart-shortcodes/wiki/Install)
-2. Available Shortcodes
-3. Extend Shortcodes
-4. Refference
-5. Limitation
-6. Contribute
+1. Shortcodes 101
+	1. 	Shortcodes as on WordPress
+	2. 	Why We Need It
+	3. 	Limitation
+2. [Install](https://github.com/qahar/opencart-shortcodes/wiki/Install)
+3. [Available Shortcodes](https://github.com/qahar/opencart-shortcodes/wiki/Available-Shortcodes)
+4. Extend Shortcodes
+5. Troubleshooting
+6. Changelog
+7. Contribute
