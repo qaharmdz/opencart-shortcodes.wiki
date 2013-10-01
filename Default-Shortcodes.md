@@ -1,6 +1,5 @@
-http://codex.wordpress.org/Shortcode_API
 
-###product_link###
+### # product_link ###
 **Description** 
 
 Generate link to product page with or without the category and manufacture parent. Return the product name or use custom text.
@@ -20,11 +19,12 @@ Enclosing
     [link_product id="xx" path="xx_xx" brand="xx"]custom text[/product_link]
 
 **Attributes**
-id
-path
-brand
-ssl
-title
+
+- **id**: product id
+- **path** : category path
+- **brand** : manufacturer id
+- **ssl** : use ssl? option: 0, 1 default: 0
+- **title** : link title
 
 > If you use Path and Brand at same time, parent link is the category
 
