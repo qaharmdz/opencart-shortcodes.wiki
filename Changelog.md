@@ -1,7 +1,11 @@
 \* Fixed<br/>
-\^ Improvements<br/>
+^ Improvements<br/>
 \+ New Feature<br/>
-\~ Deprecated
+~ Deprecated
+
+**v.1.0-RC**<br/>
+\* Issue with link shortcodes<br/>
+\+ Product module shortcodes
 
 **v.1.0-Beta**<br/>
 \+ Add link generate for: product, category, manufacture, information, custom<br/>
