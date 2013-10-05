@@ -1,14 +1,14 @@
 
 ### Downloads ###
-Lates release is v.1.0-rc.2 - [Download](https://github.com/qahar/opencart-shortcodes/releases/tag/v1.0-rc.2)
+Lates release is v.1.0-rc.3 - [Download](https://github.com/qahar/opencart-shortcodes/releases/tag/v1.0-rc.3)
 
 You can read the [changelog](https://github.com/qahar/opencart-shortcodes/wiki/Changelog) at wiki.
 [All release](https://github.com/qahar/opencart-shortcodes/releases) available for download.
 
 ### Installation ###
 1. Download and extract OpenCart Shortcodes.
-2. Inside *upload/* folder you will found two folder: *system/* and *vqmod/*
-3. Upload both *system/* and *vqmod/* folder to your site.
+2. Inside *upload/* folder you will found three folder: *catalog/*, *system/* and *vqmod/*
+3. Upload three folder above to your site.
 4. Installation is done :)
 
 ### Shortcode Test ###
